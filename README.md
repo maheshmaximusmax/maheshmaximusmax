@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Mahesh 👋
 
-<!--
-**maheshmaximusmax/maheshmaximusmax** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Jr. Automation Engineer | Industrial IoT & Open-Source Utility Builder**  
+Based in Gujarat, India. I bridge legacy industrial systems (PLCs, SCADA, Modbus) with modern web/Python tooling and build free Windows utilities to solve everyday problems.
 
-Here are some ideas to get you started:
+### Featured Open-Source Projects
+* **[Max-Paire](https://github.com/maheshmaximusmax/Max-Paire)** — Free Windows app to connect multiple Bluetooth earbuds to one PC and stream audio to all of them simultaneously.
+* **[ccw-to-csv](https://github.com/maheshmaximusmax/ccw-to-csv)** — Utility for automation engineers to convert Allen-Bradley Connected Components Workbench (CCW) files into clean CSV format.
+* **[nse-telegram-bot](https://github.com/maheshmaximusmax/nse-telegram-bot)** — Automated Python bot for daily NSE CSV alerts via Telegram.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tech Stack
+* **Industrial Automation:** Delta DVP, Siemens S7-200, Allen-Bradley Micro850, AVEVA InTouch SCADA, Modbus, SQL Server
+* **Software & IoT:** Python, Flask, HTML/JS, ESP32, OpenWrt, Tailscale
